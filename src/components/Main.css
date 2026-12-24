@@ -1,0 +1,9 @@
+﻿main
+{
+	min-height:60vh;
+	display:flex;
+	justify-content:space-evenly;
+	flex-wrap:wrap;
+	width:90%;
+	margin:16px auto;
+}
